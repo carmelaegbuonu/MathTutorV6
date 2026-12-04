@@ -1,7 +1,7 @@
 /*************************************************************************************
  *Programmer: Carmela Egbuonu and Amber Vinsonhaler
  *Date      : 20.11.2026
- *GitHub URL:https://github.com/carmelaegbuonu/MathTutorV5
+ *GitHub URL: https://github.com/carmelaegbuonu/MathTutorV6
  *Description: The function file for all the Math Tutor function other than main
  *************************************************************************************/
 
