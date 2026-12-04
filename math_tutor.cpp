@@ -264,14 +264,14 @@ void CheckForLevelChange(int &totalCorrect, int &totalIncorrect, int &mathLevel)
 * Params: None
 * Return: The user's string input
  ******************************************************************************************************************/
-string AskToPlayAgain() {
+string YesNoQuestion(string question) {
     string userInput = "?";
 
     //loop set to true to always get a response from user
     //Keep asking until the user enters any of the appropriate response
     while (true) {
         //Asks user if they would like another math question
-        cout << "Would you like to continue? (y/yes/n/no): ";
+        cout << question;
         getline(cin, userInput);
 
         //change each letter in the user's response to lowercase
@@ -364,3 +364,4 @@ void DisplaySummaryReport(const vector<vector<int> > &allQuestions) {
     cout << "Total Incorrect: " << setw(4) << right << totalIncorrect << endl;
     cout << "Average Correct: " << setw(4) << right << averageCorrect << endl;
 } // end of display summary report
+

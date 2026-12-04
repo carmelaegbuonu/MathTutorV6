@@ -79,7 +79,7 @@ int main() {
         //clear the leftover input from the previous math answer
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
-        userInput = AskToPlayAgain();
+        userInput = YesNoQuestion("Do you want to play again? (y/yes/n/no): ");
 
         //repeats the maths allQuestions if the user chooses yes or y
     } while (userInput == "yes" || userInput == "y");

@@ -19,7 +19,8 @@ vector<int> GenerateRandomQuestion(int mathLevel);
 int GetNumericValue();
 bool GiveThreeAttempts(vector<int> &currentQuestion);
 void CheckForLevelChange(int &totalCorrrect, int &totalIncorrect, int &mathLevel);
-string AskToPlayAgain();
+string YesNoQuestion(string question);
 void DisplaySummaryReport(const vector<vector<int> > &allQuestions);
+
 
 #endif //MATHTUTORV5_MATH_TUTOR_H
