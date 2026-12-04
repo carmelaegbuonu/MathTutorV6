@@ -375,6 +375,6 @@ void DisplaySummaryReport(const vector<vector<int> > &allQuestions) {
  *Params: 2D vector containing all questions
  *Return: void
  ***********************************************************************************************************************/
-void SaveCurrentQuestion(const vector<vector<int> > &allQuestions) {
-
+void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
+return 1;
 }
