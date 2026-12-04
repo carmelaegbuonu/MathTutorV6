@@ -21,6 +21,7 @@ bool GiveThreeAttempts(vector<int> &currentQuestion);
 void CheckForLevelChange(int &totalCorrrect, int &totalIncorrect, int &mathLevel);
 string YesNoQuestion(string question);
 void DisplaySummaryReport(const vector<vector<int> > &allQuestions);
+void SaveCurrentQuestion(const vector<vector<int> > &allQuestions);
 
 
 #endif //MATHTUTORV5_MATH_TUTOR_H

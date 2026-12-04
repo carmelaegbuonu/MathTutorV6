@@ -12,12 +12,17 @@
 #include <limits>   //Allows numeric_limits to clear unwanted input
 #include <vector>   //Allows vectors to store completed math allQuestions
 #include <iomanip>  //Alows setw() to format the summary report
+#include <fstream>  //Allows readind and writing files
+#include <stdexcept>//Allows throwing run time errors
 
 using namespace std;
 
 //Define constants for the maximum attempts and level range changes
 const int MAX_ATTEMPTS = 3;
 const int LEVEL_RANGE_CHANGE = 10;
+
+//Create a global constant variable with the math tutor file name
+const string FILE_NAME = "mathtutor.txt";
 
 //define the four types of math operations using an enumeration
 enum MathType { MT_ADD = 1, MT_SUB, MT_MULT, MT_DIV };
@@ -365,3 +370,11 @@ void DisplaySummaryReport(const vector<vector<int> > &allQuestions) {
     cout << "Average Correct: " << setw(4) << right << averageCorrect << endl;
 } // end of display summary report
 
+/***********************************************************************************************************************
+ *Save current game to a text file
+ *Params: 2D vector containing all questions
+ *Return: void
+ ***********************************************************************************************************************/
+void SaveCurrentQuestion(const vector<vector<int> > &allQuestions) {
+
+}
