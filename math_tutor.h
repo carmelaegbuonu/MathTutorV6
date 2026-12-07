@@ -22,6 +22,7 @@ void CheckForLevelChange(int &totalCorrrect, int &totalIncorrect, int &mathLevel
 string YesNoQuestion(string question);
 void DisplaySummaryReport(const vector<vector<int> > &allQuestions);
 void SaveCurrentGame(const vector<vector<int> > &allQuestions);
+int LoadPreviousGame(vector<vector<int>> &allQuestions);
 
 
 #endif //MATHTUTORV5_MATH_TUTOR_H

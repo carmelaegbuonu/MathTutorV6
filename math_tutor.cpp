@@ -381,6 +381,7 @@ void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
     ofstream outFS;
 
     //Ask the user if they would like to save their game
+    cout << endl;
     userInput = YesNoQuestion("Do you want to save your game (y=yes | n=no)? ");
 
     //Return to main if the user does not want to save
@@ -388,6 +389,7 @@ void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
         cout << "Save game cancelled." << endl;
         return;
     }
+    cout << endl;
     cout << "Saving data: please wait..." << endl;
 
     //Open the file for writing
@@ -404,7 +406,22 @@ void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
     {
         outFS << allQuestions.at(i).at(0) << " "
               << allQuestions.at(i).at(1) << " "
-              << allQuestions.at(i).at(1) << " "
-
+              << allQuestions.at(i).at(2) << " "
+              << allQuestions.at(i).at(3) << " "
+              << allQuestions.at(i).at(4) << " "
+              << allQuestions.at(i).at(5) << endl;
     }
+
+    //Close the file after writing all questions
+    outFS.close();
+
+    if (outFS.fail()) {
+        throw runtime_error("Error writing to " + FILE_NAME);
+    }
+
+    //Display how many questions were saved
+    cout << endl;
+    cout << allQuestions.size() << " questions saved to " << FILE_NAME << endl;
+    cout << "Game saved successfully." << endl;
+
 }

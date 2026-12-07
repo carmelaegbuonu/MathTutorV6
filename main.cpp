@@ -32,6 +32,7 @@ Description...:The Super Simple Math Tutor Version 5 is an interactive math prog
 #include <vector>   //Allows vectors to store completed math allQuestions
 #include <ctime>
 #include <limits>
+#include <stdexcept> //Allows throwing run time errors
 
 #include "math_tutor.h" // Header file with all the function prototypes
 
@@ -90,6 +91,16 @@ int main() {
     cout << "Goodbye, " << userName << "!" << endl;
 
     DisplaySummaryReport(allQuestions);
+
+    try
+    {
+        SaveCurrentGame(allQuestions);
+    }
+    catch (runtime_error &e)
+    {
+        cout << endl;
+        cout << e.what() << endl;
+    }
 
     return 0;
 }
