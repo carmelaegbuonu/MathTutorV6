@@ -61,7 +61,15 @@ int main() {
 
     //Begin the main loop to generate allQuestions
     do {
-        vector<int> currentQuestion = GenerateRandomQuestion(mathLevel);
+        vector<int> currentQuestion;//define the vector outside the try block
+
+        try {
+            currentQuestion = GenerateRandomQuestion(mathLevel);
+        } catch (runtime_error &excpt) {
+            cout << endl;
+            cout << excpt.what() << endl; //display the error
+            return -1;//end the program nicely :)
+        }
 
         bool isCorrect = GiveThreeAttempts(currentQuestion);
 

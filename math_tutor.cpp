@@ -139,6 +139,7 @@ vector<int> GenerateRandomQuestion(int mathLevel) {
         default:
             cout << "Wrong math type!" << endl;
             cout << "Contact Debbie to for any inquiries" << endl;
+            throw runtime_error("Invalid math operation: " + mathSymbol);
             break;
     } //End of switch for math operations
 
@@ -450,11 +451,11 @@ int LoadPreviousGame(vector<vector<int> > &allQuestions) {
         cout << "It looks like you have never played before." << endl;
         cout << "Good luck!" << endl;
 
-        return 1;
+        return mathLevel;
     }
 
     //Ask if the user wants to load their previous game
-    cout << ", it looks like you played this game before." << endl;
+    cout << "It looks like you played this game before." << endl;
 
     userInput = YesNoQuestion("Would you like to load your previous game (y/yes/n/no)? ");
 
