@@ -404,6 +404,7 @@ void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
     {
         outFS << allQuestions.at(i).at(0) << " "
               << allQuestions.at(i).at(1) << " "
+              << allQuestions.at(i).at(1) << " "
 
     }
 }
