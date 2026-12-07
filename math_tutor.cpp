@@ -425,3 +425,33 @@ void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
     cout << "Game saved successfully." << endl;
 
 }
+
+int LoadPreviousGame(vector<vector<int> > &allQuestions)
+{
+    string userInput = "?";
+    ifstream inFS;
+
+    int mathLevel = 1;
+    int leftNum = 0;
+    int mathSymbol = 0;
+    int rightNum = 0;
+    int correctAnswer = 0;
+    int attempt = 0;
+
+    //Open the previous game file
+    inFS.open(FILE_NAME);
+
+    //Check whether a previous game exists
+    if (!inFS.is_open()) {
+
+        cout << "It looks like you have never played before." << endl;
+        cout << "Good luck!" << endl;
+
+        return 1;
+    }
+
+    //Ask if the user wants to load their previous game
+    cout << ", it looks like you played this game before." << endl;
+
+    userInput = YesNoQuestion("Would you like to load your previous game (y/yes/n/no)? ");
+}
