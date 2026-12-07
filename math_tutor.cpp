@@ -376,5 +376,34 @@ void DisplaySummaryReport(const vector<vector<int> > &allQuestions) {
  *Return: void
  ***********************************************************************************************************************/
 void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
-return 1;
+
+    string userInput = "?";
+    ofstream outFS;
+
+    //Ask the user if they would like to save their game
+    userInput = YesNoQuestion("Do you want to save your game (y=yes | n=no)? ");
+
+    //Return to main if the user does not want to save
+    if (userInput == "n" || userInput == "no") {
+        cout << "Save game cancelled." << endl;
+        return;
+    }
+    cout << "Saving data: please wait..." << endl;
+
+    //Open the file for writing
+    outFS.open(FILE_NAME);
+
+    //Throw an error if the file cannot be opened
+    if (!outFS.is_open())
+    {
+        throw runtime_error ("Could not open file " + FILE_NAME + " for writing");
+    }
+
+    //Write each completed question to the file
+    for (int i = 0; i < allQuestions.size(); i++)
+    {
+        outFS << allQuestions.at(i).at(0) << " "
+              << allQuestions.at(i).at(1) << " "
+
+    }
 }
