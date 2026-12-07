@@ -1,8 +1,8 @@
 /*********************************************************************************************
 Section.......:Section 1-9:00 A.M.
-Program.......:MathTutorV5
-Programmers...:Carmela Egbuonu and Amber Vinsonhaler
-Date..........:11/20/2026
+Program.......:MathTutorV6
+Programmers...:Carmela Egbuonu and Dean Young
+Date..........:12/07/2026
 GitHub Report.:https://github.com/carmelaegbuonu/MathTutorV6
 Description...:The header file for Math Tutor V5 with all the function prototypes.
 **********************************************************************************************/
