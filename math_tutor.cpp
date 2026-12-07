@@ -139,7 +139,7 @@ vector<int> GenerateRandomQuestion(int mathLevel) {
         default:
             cout << "Wrong math type!" << endl;
             cout << "Contact Debbie to for any inquiries" << endl;
-            throw runtime_error("Invalid math operation: " + mathSymbol);
+            throw runtime_error(string("Invalid math operation: ") + mathSymbol);
             break;
     } //End of switch for math operations
 

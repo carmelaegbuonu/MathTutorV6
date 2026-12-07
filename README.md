@@ -1,16 +1,16 @@
-# Math Tutor V6 
+# Silly Simple Math Tutor
 
 This is a Super Simple Math Tutor for young children.
 
 <b>Table of Content</b>
 - [Version 1: Console in/out](#version-1)
-- [Version 2: Branching](#version-2)
+- [Version 2: Branching](#version-2-)
 - [Version 3: Looping](#version-3)
-- [Version 4: Vectors](#version-4)
-- [version 5: Functions](#version-5)
+- [Version 4: Vectors](#version-4-)
+- [version 5: Functions](#version-5-)
 - [Version 6: File I/O and Exceptions](#version-6)
 
-## Version 1:
+## Version 1
 **Maintainers**  
 [@marisamiller](https://github.com/marisamiller7) Marisa Miller  
 [@carmelaegbuonu](https://github.com/carmelaegbuonu) Carmela Egbuonu
@@ -30,7 +30,10 @@ This is a Super Simple Math Tutor for young children.
 
 **Console Output**  
 ---  
-![Intro](Assets/MathTutorV1_Intro.png)
+![Intro](Assets/MathTutorV1_Intro.png)   
+
+[Back to Top](#silly-simple-math-tutor)
+
 ---  
 
 ## Version 2  
@@ -61,16 +64,25 @@ This is a Super Simple Math Tutor for young children.
 ---
 ## Correct Answer  
 
-![Correct Answer](Assets/MathTutorV2_CorrectAnswer.png)
+![Correct Answer](Assets/MathTutorV2_CorrectAnswer.png)   
+
+[Back to Top](#silly-simple-math-tutor)
+
 --- 
 ## Incorrect Answer  
 
 ![Incorrect Answer](Assets/MathTutorV2_IncorrectAnswer.png)  
+
+[Back to Top](#silly-simple-math-tutor)
+
 ---  
 ## Invalid Variable  
 
 ![Invalid Variable](Assets/MathTutorV2_InvalidVariable.png)  
----  
+
+[Back to Top](#silly-simple-math-tutor)
+
+
 
 ## Version 3
 **Maintainers**  
@@ -94,24 +106,35 @@ This is a Super Simple Math Tutor for young children.
 ----
 ## Leveling Up
 
-![Leveling Up](Assets/MathTutorV3_LevelingUp.png)
+![Leveling Up](Assets/MathTutorV3_LevelingUp.png)   
+
+[Back to Top](#silly-simple-math-tutor)
+
 
 ----
 ## Leveling Down
 
-![Leveling Down](Assets/MathTutorV3_LevelingDown.png)
+![Leveling Down](Assets/MathTutorV3_LevelingDown.png)   
+
+[Back to Top](#silly-simple-math-tutor)
+
 
 ----
 ## Invalid Numeric Input
 
-![Invalid Numeric Input](Assets/MathTutorV3_InvalidNumericInput.png)
+![Invalid Numeric Input](Assets/MathTutorV3_InvalidNumericInput.png)   
+
+[Back to Top](#silly-simple-math-tutor)
+
 
 ----
 ## Invalid Yes or No Input
 
-![Invalid Yes or No Input](Assets/MathTutorV3_InvalidYesOrNoInput.png)
+![Invalid Yes or No Input](Assets/MathTutorV3_InvalidYesOrNoInput.png)   
 
-----
+[Back to Top](#silly-simple-math-tutor)
+
+
 
 ## Version 4  
 **Maintainers**  
@@ -170,11 +193,12 @@ This is a Super Simple Math Tutor for young children.
 | `AskToPlayAgain(userName)` | Asks whether to keep playing and accepts only y,yes,n, or no in any capitalization. It returns the answer in lowercase |  
 | `DisplaySummaryReport(allQuestions)` | Prints a table of every question with its level and attempts, followed by the totals and the percent correct |  
 
+[Back to Top](#silly-simple-math-tutor)
+
 ## Version 6
 **Maintainers**
 
-[@deanyoung12](https://github.com/deanyoung12)Dean Young  
-
+[@deanyoung12](https://github.com/deanyoung12)Dean Young   
 [@carmelaegbuonu](https://github.com/carmelaegbuonu) Carmela Egbuonu
 
 **New Features**
@@ -210,18 +234,19 @@ This is a Super Simple Math Tutor for young children.
 
 ## Saving Current Game
 
-![Screenshot 2026-12-07 145251.png](Assets/Screenshot%202026-12-07%20145251.png)
+![Saving Current Game](Assets/MathTutorV6_SaveCurrentGame.png)
+
+[Back to Top](#silly-simple-math-tutor)
 
 ---
 
 ## Loading Previous Game
 
-![Screenshot 2026-12-07 145331.png](Assets/Screenshot%202026-12-07%20145331.png)
-
----
+![Loading Previous Game](Assets/MathTutorV6_ReloadPreviousGame.png)
 
 
-[Back to Top](#math-tutor-v5-)
+
+[Back to Top](#silly-simple-math-tutor)
 
 
 

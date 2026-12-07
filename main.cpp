@@ -1,8 +1,8 @@
 /*********************************************************************************************
 Section.......:Section 1-9:00 A.M.
 Program.......:MathTutorV5
-Programmers...:Carmela Egbuonu and Amber Vinsonhaler
-Date..........:2026.10.16
+Programmers...:Carmela Egbuonu and Dean Young
+Date..........:2026.12.07
 GitHub Report.:https://github.com/carmelaegbuonu/MathTutorV6
 Description...:The Super Simple Math Tutor Version 5 is an interactive math program designed for
               children to improve their math skills in a fun way. It creates random allQuestions using
@@ -23,6 +23,10 @@ Description...:The Super Simple Math Tutor Version 5 is an interactive math prog
 - Asks if the user wants another question and checks for a valid yes or no response.
 - Repeats the allQuestions if the user continues or displays a goodbye message if they quit.
 - Added vectors in vectors to store information inorder to give the user a summary.
+- Allows the user to save and load their game.
+- Displays the number of questions saved or loaded.
+- Uses a reusable function for yes or no questions.
+- Uses exception handling to handle errors.
 **********************************************************************************************/
 
 
