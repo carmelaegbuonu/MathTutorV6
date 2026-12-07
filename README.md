@@ -210,13 +210,13 @@ This is a Super Simple Math Tutor for young children.
 
 ## Saving Current Game
 
-(Add screenshot here)
+![Screenshot 2026-12-07 145251.png](Assets/Screenshot%202026-12-07%20145251.png)
 
 ---
 
 ## Loading Previous Game
 
-(Add screenshot here)
+![Screenshot 2026-12-07 145331.png](Assets/Screenshot%202026-12-07%20145331.png)
 
 ---
 
