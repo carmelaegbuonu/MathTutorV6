@@ -8,6 +8,7 @@ This is a Super Simple Math Tutor for young children.
 - [Version 3: Looping](#version-3)
 - [Version 4: Vectors](#version-4)
 - [version 5: Functions](#version-5)
+- [Version 6: File I/O and Exceptions](#version-6)
 
 ## Version 1:
 **Maintainers**  
@@ -168,6 +169,56 @@ This is a Super Simple Math Tutor for young children.
 | `CheckForLevelChange(totalCorrect,totalIncorect,mathLevel)` | Moves the user up a level after 3 correct answers, or down after 3 wrong ones (never below 1) |  
 | `AskToPlayAgain(userName)` | Asks whether to keep playing and accepts only y,yes,n, or no in any capitalization. It returns the answer in lowercase |  
 | `DisplaySummaryReport(allQuestions)` | Prints a table of every question with its level and attempts, followed by the totals and the percent correct |  
+
+## Version 6
+**Maintainers**
+
+[@deanyoung12](https://github.com/deanyoung12)Dean Young  
+
+[@carmelaegbuonu](https://github.com/carmelaegbuonu) Carmela Egbuonu
+
+**New Features**
+- Allows users to save their current game progress to a file.
+- Allows users to load a previously saved game when starting the program.
+- Asks the user whether they want to save or load a game.
+- Displays the number of questions successfully saved or loaded.
+- Handles file errors using exceptions.
+- Handles invalid math operations using exceptions.
+
+**New Concepts**
+- File output using `ofstream`.
+- File input using `ifstream`.
+- Opening and closing files.
+- Reading from and writing to text files.
+- Using a global constant for the file name.
+- Generalizing functions using parameters.
+- Exception handling using `try`, `catch`, and `throw`.
+- Using `runtime_error` to report errors.
+- Reading and writing data stored in 2D vectors.
+
+**Functions**
+
+| Function | What it does |
+| --- | --- |
+| `YesNoQuestion(question)` | Asks a yes-or-no question and accepts y, yes, n, or no in any capitalization. Returns the answer in lowercase. |
+| `SaveCurrentGame(allQuestions)` | Asks whether the user wants to save their game, then writes the questions stored in the 2D vector to `mathtutor.txt`. |
+| `LoadPreviousGame(allQuestions)` | Checks whether a previous game file exists, asks whether the user wants to load it, and reads the saved questions into the 2D vector. |
+
+**Console Output**
+
+---
+
+## Saving Current Game
+
+(Add screenshot here)
+
+---
+
+## Loading Previous Game
+
+(Add screenshot here)
+
+---
 
 
 [Back to Top](#math-tutor-v5-)
