@@ -92,6 +92,7 @@ int main() {
 
     DisplaySummaryReport(allQuestions);
 
+    //Save current game using try-catch
     try
     {
         SaveCurrentGame(allQuestions);
@@ -102,6 +103,12 @@ int main() {
         cout << e.what() << endl;
     }
 
+    //Load the previous game using try-catch
+    try {
+        mathLevel = LoadPreviousGame(allQuestions);
+    } catch (runtime_error &e) {
+        cout << "ERROR: " << e.what() << endl;
+    }
     return 0;
 }
 

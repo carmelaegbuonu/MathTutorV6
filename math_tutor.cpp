@@ -425,9 +425,12 @@ void SaveCurrentGame(const vector<vector<int> > &allQuestions) {
     cout << "Game saved successfully." << endl;
 
 }
-
-int LoadPreviousGame(vector<vector<int> > &allQuestions)
-{
+/***********************************************************************************************************************
+ *Save current game to a text file
+ *Params: 2D vector containing all questions
+ *Return: void
+ ***********************************************************************************************************************/
+int LoadPreviousGame(vector<vector<int> > &allQuestions) {
     string userInput = "?";
     ifstream inFS;
 
@@ -454,4 +457,36 @@ int LoadPreviousGame(vector<vector<int> > &allQuestions)
     cout << ", it looks like you played this game before." << endl;
 
     userInput = YesNoQuestion("Would you like to load your previous game (y/yes/n/no)? ");
+
+    //Check whether the user wants to cancel the load
+    if (userInput == "n" || userInput == "no") {
+        cout << "Your progress has been reset!" << endl;
+        inFS.close();
+        return mathLevel;
+    }
+
+    //Tell the user that the game is being loaded
+    cout << endl;
+    cout << "Loading game, please wait..." << endl;
+
+    //Read one question at a time from the file
+    while (inFS >> mathLevel >> leftNum >> mathSymbol>> rightNum >> correctAnswer >> attempt)
+    {
+        allQuestions.push_back({mathLevel, leftNum, mathSymbol, rightNum, correctAnswer, attempt});
+    }
+
+    //Check whether the file was read successfully to the end
+    if (!inFS.eof()) {
+        throw runtime_error("Unable to read the previous game file!");
+    }
+
+    //Close the file
+    inFS.close();
+
+    //Display a summary of how many questions were loaded
+    cout << allQuestions.size() << " questions were successfully loaded!" << endl;
+
+    return mathLevel;
 }
+
+
