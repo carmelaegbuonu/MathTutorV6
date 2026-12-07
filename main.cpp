@@ -34,8 +34,8 @@ Description...:The Super Simple Math Tutor Version 5 is an interactive math prog
 #include <string>   //Allows the use oof strings to store the user's name and responses
 #include <cstdlib>  //For generating random numbers
 #include <vector>   //Allows vectors to store completed math allQuestions
-#include <ctime>
-#include <limits>
+#include <ctime>    //Allows the use of time() to seed the random number generator
+#include <limits>   //Allows the use of numeric_limits to clear unwanted input
 #include <stdexcept> //Allows throwing run time errors
 
 #include "math_tutor.h" // Header file with all the function prototypes
